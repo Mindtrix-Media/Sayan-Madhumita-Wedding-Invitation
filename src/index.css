@@ -20,6 +20,7 @@
     font-family: var(--font-body);
     background-color: #f6e4c8;
     color: #3a1711;
+    scrollbar-gutter: stable;
   }
 
   h1,

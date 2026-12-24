@@ -1,5 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Lenis from 'lenis';
+import { IntroOverlay } from './components/IntroOverlay';
 import { HeroSection } from './components/HeroSection';
 import { SaveTheDateSection } from './components/SaveTheDateSection';
 import { GallerySection } from './components/GallerySection';
@@ -10,6 +11,8 @@ import { FooterSection } from './components/FooterSection';
 import { Reveal } from './components/Reveal';
 
 export default function App() {
+  const [showIntro, setShowIntro] = useState(true);
+
   useEffect(() => {
     if ('scrollRestoration' in window.history) {
       window.history.scrollRestoration = 'manual';
@@ -38,6 +41,7 @@ export default function App() {
   return (
     /* Full-viewport crimson Banarasi silk backdrop fixed on tablet & desktop (GPU-safe, hidden on mobile) */
     <div className="min-h-[100dvh] w-full flex justify-center relative">
+      {showIntro && <IntroOverlay onFinish={() => setShowIntro(false)} />}
       <div
         aria-hidden="true"
         className="hidden sm:block fixed inset-0 pointer-events-none -z-10 desktop-ceremonial-backdrop"
