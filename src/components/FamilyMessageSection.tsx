@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import ritualImg from '../assets/elements/ritual.png';
 import { FAMILY_MESSAGE_BG_IMAGE_PATH, WEDDING_COPY } from '../data/weddingData';
 import {
   CornerAlpona,
@@ -36,7 +37,7 @@ export const FamilyMessageSection: React.FC = () => {
 
       {/* Safe inner 9:16 content area centered cleanly clear of top-left floral garland & bottom mangal ghot/attire drape */}
       <div className="relative z-10 h-full w-full [container-type:size]">
-        <div className="h-full w-full flex flex-col items-center justify-evenly px-[9.5cqw] pt-[8.8cqh] pb-[19.5cqh]">
+        <div className="h-full w-full flex flex-col items-center justify-center gap-[clamp(10px,2cqh,18px)] px-[9.5cqw] pt-[8.8cqh] pb-[32cqh]">
           {/* Part A: Heartfelt Family Invitation Heading */}
           <Reveal delay={0.05} className="text-center flex flex-col items-center max-w-[64cqw]">
             <p className="text-[clamp(9px,2.45cqw,11px)] font-semibold tracking-wider text-[#8B1313] leading-tight">
@@ -46,9 +47,9 @@ export const FamilyMessageSection: React.FC = () => {
               {copy.heading}
             </h2>
             <GoldenBrushFlourish className="w-[clamp(80px,24cqw,112px)] h-auto mt-[0.45cqh]" />
-            <p className="mt-[0.65cqh] text-[clamp(9.5px,2.7cqw,12.5px)] text-[#5C291E] leading-[1.42]">
+            {/* <p className="mt-[0.65cqh] text-[clamp(9.5px,2.7cqw,12.5px)] text-[#5C291E] leading-[1.42]">
               {copy.lead}
-            </p>
+            </p> */}
           </Reveal>
 
           {/* Ornate Ceremonial Dotted-Frame Quote Card */}
@@ -83,20 +84,23 @@ export const FamilyMessageSection: React.FC = () => {
             </div>
           </Reveal>
 
-          {/* Part B: Dress Code Block centered cleanly above the bottom traditional attire illustration */}
-          <Reveal delay={0.25} className="w-full text-center flex flex-col items-center max-w-[68cqw]">
-            <LotusDivider className="mb-[1.2cqh] w-full max-w-[60cqw]" />
+          {/* Part B: Leaves & Line Divider */}
+          <Reveal delay={0.25} className="w-full flex flex-col items-center">
+            <LotusDivider className="w-full max-w-[60cqw]" />
+          </Reveal>
+        </div>
 
-            <p className="text-[clamp(9px,2.45cqw,11px)] font-bold tracking-[0.14em] text-[#8B1313] leading-tight">
-              {copy.dressCodeKicker}
-            </p>
-            <h3 className="mt-[0.35cqh] text-[clamp(1.04rem,4.7cqw,1.34rem)] font-bold text-[#3A1711] leading-tight">
-              {copy.dressCodeHeading}
-            </h3>
-            <GoldenBrushFlourish className="w-[clamp(76px,22cqw,104px)] h-auto mt-[0.4cqh]" />
-            <p className="mt-[0.65cqh] text-[clamp(9.5px,2.7cqw,12.5px)] text-[#5C291E] leading-[1.42]">
-              {copy.dressCodeLead}
-            </p>
+        {/* Traditional Bengali Wedding Ritual Illustration positioned neatly below divider */}
+        <div className="absolute bottom-[9.5cqh] left-1/2 -translate-x-1/2 z-10 pointer-events-none select-none">
+          <Reveal delay={0.3} className="flex justify-center">
+            <img
+              src={ritualImg}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              className="h-[clamp(115px,22cqh,185px)] w-auto object-contain"
+            />
           </Reveal>
         </div>
       </div>

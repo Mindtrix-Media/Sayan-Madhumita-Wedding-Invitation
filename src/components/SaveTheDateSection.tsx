@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { Calendar } from 'lucide-react';
+import standImg from '../assets/elements/stand.png';
 import { Reveal } from './Reveal';
 import {
-  downloadWeddingIcs,
   ORNATE_PARCHMENT_BG_PATH,
   WEDDING_COPY,
   WEDDING_DATE_ISO,
@@ -12,7 +11,6 @@ import {
   GoldenBrushFlourish,
   LeafFlourish,
   LotusDivider,
-  ScallopedActionButton,
 } from './CardOrnaments';
 
 interface CountdownTimerState {
@@ -31,10 +29,10 @@ function getUpcomingWeddingTargetMs(nowMs: number): number {
   if (configuredTarget > nowMs) return configuredTarget;
 
   const year = new Date(nowMs).getFullYear();
-  const thisYearTarget = new Date(`${year}-02-25T19:00:00+05:30`).getTime();
+  const thisYearTarget = new Date(`${year}-02-11T18:00:00+05:30`).getTime();
   if (thisYearTarget > nowMs) return thisYearTarget;
 
-  return new Date(`${year + 1}-02-25T19:00:00+05:30`).getTime();
+  return new Date(`${year + 1}-02-11T18:00:00+05:30`).getTime();
 }
 
 function computeCountdown(): CountdownTimerState {
@@ -50,10 +48,10 @@ function computeCountdown(): CountdownTimerState {
   return { days, hours, minutes, seconds };
 }
 
-// February 2026 starts on Sunday (Feb 1 = Sun) and has 28 days (exact 4 x 7 grid)
-const FEB_2026_DAYS = Array.from({ length: 28 }, (_, i) => i + 1);
-const HIGHLIGHTED_DAYS = new Set([25, 26, 27]);
-const MAIN_WEDDING_DAY = 25;
+// February 2027 starts on Monday (Feb 1 = Mon, 1 leading blank cell) and has 28 days
+const FEB_2027_LEADING_EMPTY = 1;
+const FEB_2027_DAYS = Array.from({ length: 28 }, (_, i) => i + 1);
+const HIGHLIGHTED_DAYS = new Set([11]);
 
 export const SaveTheDateSection: React.FC = () => {
   const [countdown, setCountdown] = useState<CountdownTimerState>(() => computeCountdown());
@@ -98,7 +96,7 @@ export const SaveTheDateSection: React.FC = () => {
 
       {/* Container-sized 9:16 inner safe-area layout centered cleanly inside the arch, double border & lotus corners */}
       <div className="relative z-10 h-full w-full [container-type:size]">
-        <div className="h-full w-full flex flex-col items-center justify-center gap-[clamp(10px,2.2cqh,18px)] px-[9.5cqw] pt-[14.2cqh] pb-[6.8cqh]">
+        <div className="h-full w-full flex flex-col items-center justify-center gap-[clamp(10px,2cqh,16px)] px-[9.5cqw] pt-[12cqh] pb-[16cqh]">
           {/* Section Heading — centered inside the golden arch */}
           <Reveal delay={0.05} className="text-center flex flex-col items-center max-w-[68cqw]">
             <p className="text-[clamp(9px,2.45cqw,11px)] font-semibold tracking-wider text-[#8B1313] leading-tight">
@@ -141,7 +139,7 @@ export const SaveTheDateSection: React.FC = () => {
                   <span
                     key={day}
                     className={`text-[clamp(8px,2.3cqw,10px)] font-bold leading-none whitespace-nowrap ${
-                      idx >= 3 && idx <= 5 ? 'text-[#8B1313]' : 'text-[#5C291E]'
+                      idx === 4 ? 'text-[#8B1313]' : 'text-[#5C291E]'
                     }`}
                   >
                     {day}
@@ -149,13 +147,16 @@ export const SaveTheDateSection: React.FC = () => {
                 ))}
               </div>
 
-              {/* Crisp 4x7 Calendar Dates Grid (February 2026) — All 28 Dates Visible, 24-25-26 Highlighted */}
+              {/* Crisp Calendar Dates Grid (February 2027) — 11th (Thursday) Highlighted */}
               <div
                 role="grid"
                 aria-label={copy.monthTitle}
                 className="mt-[0.9cqh] grid grid-cols-7 gap-x-0.5 gap-y-[0.55cqh] text-center"
               >
-                {FEB_2026_DAYS.map((day) => {
+                {Array.from({ length: FEB_2027_LEADING_EMPTY }).map((_, i) => (
+                  <div key={`empty-${i}`} role="gridcell" aria-hidden="true" className="h-[clamp(22px,3.8cqh,31px)]" />
+                ))}
+                {FEB_2027_DAYS.map((day) => {
                   const isCelebrationDay = HIGHLIGHTED_DAYS.has(day);
 
                   return (
@@ -224,12 +225,18 @@ export const SaveTheDateSection: React.FC = () => {
             />
           </Reveal>
 
-          {/* Hero-Style Scalloped Ceremonial Add to Calendar Button — nestled between bottom lotus corners */}
+        </div>
+
+        {/* Traditional Bengali Piri Stand anchored at bottom */}
+        <div className="absolute bottom-[4.2cqh] left-1/2 -translate-x-1/2 z-10 pointer-events-none select-none">
           <Reveal delay={0.35} className="flex justify-center">
-            <ScallopedActionButton
-              onClick={downloadWeddingIcs}
-              label={copy.addToCalendar}
-              icon={<Calendar className="w-[clamp(12px,3.2cqw,14px)] h-[clamp(12px,3.2cqw,14px)]" aria-hidden="true" />}
+            <img
+              src={standImg}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              className="w-[clamp(120px,40cqw,185px)] h-auto object-contain"
             />
           </Reveal>
         </div>

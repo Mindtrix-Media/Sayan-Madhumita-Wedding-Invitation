@@ -76,7 +76,7 @@ export const VenueSection: React.FC = () => {
                   {!imgError ? (
                     <img
                       src={bengaliVenueEntrance}
-                      alt="Radha-Krishna Bibaho Bhaban illuminated evening entrance decorated with marigold garlands, banana trees, and brass lamps"
+                      alt="Kankurgachi Abhijan Club illuminated evening entrance decorated with marigold garlands, banana trees, and brass lamps"
                       loading="lazy" decoding="async" referrerPolicy="no-referrer"
                       onError={() => setImgError(true)}
                       className="w-full h-[18.2cqh] object-cover object-center"

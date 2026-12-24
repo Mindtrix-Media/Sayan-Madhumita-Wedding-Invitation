@@ -33,7 +33,7 @@ export const HeroSection: React.FC = () => {
         {!heroImgError ? (
           <img
             src={HERO_BG_IMAGE_PATH}
-            alt="Bengali wedding invitation background featuring banana leaves, jasmine garland, hibiscus, Banarasi drape, illustrated couple Kunal Ash and Trishitha Chowdhury, Topor, Mangal Ghat, brass Pradip, and Mishti"
+            alt="Bengali wedding invitation background featuring banana leaves, jasmine garland, hibiscus, Banarasi drape, illustrated couple Sayan Basak and Madhumita Ghosh, Topor, Mangal Ghat, brass Pradip, and Mishti"
             referrerPolicy="no-referrer"
             onError={() => setHeroImgError(true)}
             className="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-bottom z-0"
@@ -105,7 +105,7 @@ export const HeroSection: React.FC = () => {
             <Reveal immediate delay={0.4} className="w-full flex flex-col items-center justify-center">
               <img
                 src={nameImg}
-                alt="Kunal Ash & Trishitha Chowdhury"
+                alt="Sayan Basak & Madhumita Ghosh"
                 className="w-[clamp(100px,36cqw,160px)] h-auto object-contain"
               />
             </Reveal>

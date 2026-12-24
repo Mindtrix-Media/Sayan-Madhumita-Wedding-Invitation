@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Calendar, Heart, MapPin } from 'lucide-react';
+import { Heart, MapPin } from 'lucide-react';
+import containerImg from '../assets/elements/container.png';
 import { Reveal } from './Reveal';
 import {
-  downloadWeddingIcs,
   EVENTS_BG_IMAGE_PATH,
   WEDDING_COPY,
   WEDDING_DAYS,
@@ -12,7 +12,6 @@ import {
   CornerAlpona,
   GoldenBrushFlourish,
   LeafFlourish,
-  ScallopedActionButton,
 } from './CardOrnaments';
 
 export const EventsSection: React.FC = () => {
@@ -46,7 +45,7 @@ export const EventsSection: React.FC = () => {
 
       {/* Safe inner 9:16 content area centered between top silk arch/garland/lanterns & bottom dhak/pradip drape */}
       <div className="relative z-10 h-full w-full [container-type:size]">
-        <div className="h-full w-full flex flex-col items-center justify-start gap-[clamp(6px,1.2cqh,10px)] px-[9cqw] pt-[15cqh] pb-[14cqh]">
+        <div className="h-full w-full flex flex-col items-center justify-start gap-[clamp(6px,1.2cqh,10px)] px-[12.5cqw] pt-[15cqh] pb-[14cqh]">
           {/* Section Header — centered neatly between top-left garland and top-right hanging lanterns */}
           <Reveal delay={0.05} className="text-center flex flex-col items-center max-w-[58cqw]">
             <p className="text-[clamp(8.5px,2.35cqw,10.5px)] font-semibold tracking-wider text-[#8B1313] leading-tight">
@@ -66,7 +65,11 @@ export const EventsSection: React.FC = () => {
           <div
             role="tablist"
             aria-label={copy.events.heading}
-            className="w-full grid grid-cols-3 gap-[1.8cqw]"
+            className={`w-full grid gap-[1.8cqw] ${
+              WEDDING_DAYS.length === 1
+                ? 'grid-cols-1 max-w-[46cqw] mx-auto'
+                : 'grid-cols-3'
+            }`}
           >
             {WEDDING_DAYS.map((day) => {
               const isSelected = day.id === activeDay.id;
@@ -129,7 +132,7 @@ export const EventsSection: React.FC = () => {
             id={`panel-${activeDay.id}`}
             role="tabpanel"
             aria-labelledby={`tab-${activeDay.id}`}
-            className="relative w-full bg-[#FBF1DC]/92  ceremonial-dotted-frame rounded-xl px-[4cqw] py-[2cqh] shadow-[0_8px_22px_rgba(74,10,10,0.08)]"
+            className="relative w-full mx-auto bg-[#FBF1DC]/92 ceremonial-dotted-frame rounded-xl px-[4.5cqw] py-[2cqh] shadow-[0_8px_22px_rgba(74,10,10,0.08)]"
           >
             <CornerAlpona position="tl" className="absolute top-1 left-1 w-[4.8cqw] h-[4.8cqw] opacity-65" />
             <CornerAlpona position="tr" className="absolute top-1 right-1 w-[4.8cqw] h-[4.8cqw] opacity-65" />
@@ -137,14 +140,14 @@ export const EventsSection: React.FC = () => {
             <CornerAlpona position="br" className="absolute bottom-1 right-1 w-[4.8cqw] h-[4.8cqw] opacity-65" />
 
             <div className="relative z-10 px-0.5">
-              {/* Active Day Header — Single Line Fit */}
+              {/* Active Day Header — Centered Fit */}
               <div className="flex flex-col items-center text-center pb-[1.1cqh] border-b border-dashed border-[#8B1313]/25">
                 <div className="inline-flex items-center justify-center gap-1.5 max-w-full">
-                  <LeafFlourish className="w-[clamp(12px,3.4cqw,16px)] h-auto shrink-0" />
-                  <h3 className="font-serif text-[clamp(11px,3.1cqw,14.5px)] font-bold text-[#8B1313] leading-snug whitespace-nowrap">
+                  <LeafFlourish className="w-[clamp(11px,3.2cqw,15px)] h-auto shrink-0" />
+                  <h3 className="font-serif text-[clamp(10px,2.85cqw,13.5px)] font-bold text-[#8B1313] leading-snug text-center">
                     {activeDay.fullDateHeading}
                   </h3>
-                  <LeafFlourish flip className="w-[clamp(12px,3.4cqw,16px)] h-auto shrink-0" />
+                  <LeafFlourish flip className="w-[clamp(11px,3.2cqw,15px)] h-auto shrink-0" />
                 </div>
                 <p className="mt-[0.3cqh] text-[clamp(8.5px,2.4cqw,10.5px)] font-semibold text-[#9C5C14]">
                   {activeDay.themeTitle}
@@ -155,8 +158,8 @@ export const EventsSection: React.FC = () => {
               <div className="mt-[0.9cqh]">
                 {activeDay.events.map((ev, index) => (
                   <div key={ev.id}>
-                    <article className="py-[1.1cqh] first:pt-[0.4cqh] last:pb-[0.4cqh] flex items-stretch gap-[2.4cqw]">
-                      <div className="w-[20.5cqw] shrink-0 flex flex-col items-end justify-center text-right">
+                    <article className="py-[1.1cqh] first:pt-[0.4cqh] last:pb-[0.4cqh] w-full flex items-stretch justify-center gap-[2.2cqw]">
+                      <div className="w-[17.5cqw] shrink-0 flex flex-col items-end justify-center text-right">
                         <p className="font-serif text-[clamp(9.5px,2.75cqw,12px)] font-bold text-[#8B1313] leading-tight tabular-nums">
                           {ev.time}
                         </p>
@@ -198,14 +201,20 @@ export const EventsSection: React.FC = () => {
           </div>
           </Reveal>
 
-          {/* Hero-Style Scalloped Add to Calendar Button — fixed above the open center valley of the bottom drape */}
-          <div className="absolute bottom-[18cqh] left-1/2 -translate-x-1/2 z-20 flex justify-center">
-            <ScallopedActionButton
-              onClick={downloadWeddingIcs}
-              label={copy.utility.saveDate}
-              icon={<Calendar className="w-[clamp(12px,3.2cqw,14px)] h-[clamp(12px,3.2cqw,14px)]" aria-hidden="true" />}
+        </div>
+
+        {/* Traditional Bengali Gachkouto Container anchored at bottom, rotated 35deg */}
+        <div className="absolute bottom-[6cqh] left-1/2 -translate-x-1/2 z-10 pointer-events-none select-none">
+          <Reveal delay={0.35} className="flex justify-center">
+            <img
+              src={containerImg}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              className="h-[clamp(80px,16cqh,132px)] w-auto object-contain rotate-[35deg]"
             />
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>

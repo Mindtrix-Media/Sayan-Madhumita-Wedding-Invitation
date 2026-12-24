@@ -21,7 +21,7 @@ export const FooterSection: React.FC = () => {
       {!bgError ? (
         <img
           src={FOOTER_BG_IMAGE_PATH}
-          alt="Illustrated Bengali wedding couple Kunal Ash and Trishitha Chowdhury with Topor, Mangal Ghat, brass Pradip, and Mishti"
+          alt="Illustrated Bengali wedding couple Sayan Basak and Madhumita Ghosh with Topor, Mangal Ghat, brass Pradip, and Mishti"
           loading="lazy" decoding="async" referrerPolicy="no-referrer"
           onError={() => setBgError(true)}
           className="pointer-events-none select-none absolute inset-0 w-full h-full object-cover z-0"
@@ -52,7 +52,7 @@ export const FooterSection: React.FC = () => {
 
               <img
                 src={nameImg}
-                alt="Kunal Ash & Trishitha Chowdhury"
+                alt="Sayan Basak & Madhumita Ghosh"
                 loading="lazy"
                 decoding="async"
                 className="mt-[1.1cqh] w-[clamp(80px,28cqw,125px)] h-auto object-contain"

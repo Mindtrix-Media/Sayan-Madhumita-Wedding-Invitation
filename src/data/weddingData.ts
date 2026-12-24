@@ -66,22 +66,22 @@ export const VENUE_BG_IMAGE_PATH = venueBgImage;
 
 export const FOOTER_BG_IMAGE_PATH = footerBgImage;
 
-export const WEDDING_DATE_ISO = '2026-02-25T19:00:00+05:30';
+export const WEDDING_DATE_ISO = '2027-02-11T18:00:00+05:30';
 
 export const VENUE_ADDRESS =
-  'Radha-Krishna Bibaho Bhaban, Uttarpara, Hooghly, West Bengal — 712258';
+  'Kankurgachi Abhijan Club, 8, Ramkrishna Sarani Road, Scheme VI-M, Phoolbagan, Kankurgachi, Kolkata - 700 054';
 
 export const GOOGLE_MAPS_URL =
-  'https://www.google.com/maps/search/?api=1&query=Radha+Krishna+Bibaho+Bhaban+Uttarpara+Hooghly+West+Bengal';
+  'https://www.google.com/maps/search/?api=1&query=Kankurgachi+Abhijan+Club+8+Ramkrishna+Sarani+Road+Phoolbagan+Kankurgachi+Kolkata+700054';
 
 export const WEDDING_DAYS: WeddingDaySchedule[] = [
   {
     id: 'day1',
     dayNumber: 'Day 1',
-    shortDate: '25 Feb',
-    bengaliDate: '১২ই ফাল্গুন',
-    fullDateHeading: 'Wednesday, 25th February 2026',
-    themeTitle: '১২ই ফাল্গুন, ১৪৩২ · শুভ বিবাহ',
+    shortDate: '11 Feb',
+    bengaliDate: '২৮শে মাঘ',
+    fullDateHeading: 'Thursday, 11th February 2027',
+    themeTitle: '২৮শে মাঘ, ১৪৩৩ · শুভবিবাহ',
     isMainWeddingDay: true,
     events: [
       {
@@ -91,9 +91,9 @@ export const WEDDING_DAYS: WeddingDaySchedule[] = [
         dayGroup: 'morning',
         title: 'বৃদ্ধি ও মঙ্গলঘট স্থাপন',
         subtitle: 'প্রাতঃকালীন মাঙ্গলিক আচার',
-        date: '25 Feb 2026',
+        date: '11 Feb 2027',
         time: '8:00 AM',
-        venue: 'Family Residence, Uttarpara',
+        venue: 'Family Residence, Maniktala, Kolkata - 54',
         description:
           'পূর্বপুরুষদের স্মরণে বৈদিক মন্ত্রোচ্চারণ ও মঙ্গলঘট স্থাপনের মধ্য দিয়ে শুভ বিবাহের সূচনা।',
         attire: 'সাদা বা হালকা তসর',
@@ -105,9 +105,9 @@ export const WEDDING_DAYS: WeddingDaySchedule[] = [
         dayGroup: 'morning',
         title: 'গায়ে হলুদ / নান্নীমুখ',
         subtitle: 'শঙ্খধ্বনি ও হলুদ উৎসব',
-        date: '25 Feb 2026',
+        date: '11 Feb 2027',
         time: '10:00 AM',
-        venue: 'Family Residence, Uttarpara',
+        venue: 'Family Residence, Maniktala, Kolkata - 54',
         description:
           'গুরুজনদের আশীর্বাদে নান্নীমুখ ও কাঁচা হলুদ, রজনীগন্ধার মালায় রঙিন গায়ে হলুদের সকাল।',
         attire: 'বাসন্তী হলুদ ও লাল পাড় শাড়ি বা পাঞ্জাবি',
@@ -119,9 +119,9 @@ export const WEDDING_DAYS: WeddingDaySchedule[] = [
         dayGroup: 'evening',
         title: 'বর আগমন ও বরবরণ',
         subtitle: 'সন্ধ্যার বরবরণ ও আগমন',
-        date: '25 Feb 2026',
+        date: '11 Feb 2027',
         time: '6:30 PM',
-        venue: 'Radha-Krishna Bibaho Bhaban, Uttarpara',
+        venue: 'Kankurgachi Abhijan Club, Kolkata - 700 054',
         description:
           'শঙ্খধ্বনি, উলুধ্বনি ও পঞ্চপ্রদীপের আলোয় সাদর বরবরণ ও বিবাহ আসরে বরের আগমন।',
         attire: 'বেনারসি, সিল্ক শাড়ি ও ধুতি-পাঞ্জাবি',
@@ -132,89 +132,13 @@ export const WEDDING_DAYS: WeddingDaySchedule[] = [
         dayId: 'day1',
         dayGroup: 'evening',
         title: 'মালাবদল ও সিঁদুরদান',
-        subtitle: 'শুভ পরিণয় ও প্রীতিভোজ',
-        date: '25 Feb 2026',
+        subtitle: 'শুভ পরিণয় · গোধূলি লগ্ন',
+        date: '11 Feb 2027',
         time: '8:00 PM onwards',
-        venue: 'Radha-Krishna Bibaho Bhaban, Uttarpara',
+        venue: 'Kankurgachi Abhijan Club, Kolkata - 700 054',
         description:
           'শুভ দৃষ্টি, রজনীগন্ধার মালাবদল, অগ্নিসাক্ষী করে সাত পাক ও পবিত্র সিঁদুরদানের মধ্য দিয়ে চিরন্তন বন্ধন।',
         attire: 'ঐতিহ্যবাহী উৎসবের সাজ',
-      },
-    ],
-  },
-  {
-    id: 'day2',
-    dayNumber: 'Day 2',
-    shortDate: '26 Feb',
-    bengaliDate: '১৩ই ফাল্গুন',
-    fullDateHeading: 'Thursday, 26th February 2026',
-    themeTitle: '১৩ই ফাল্গুন, ১৪৩২ · বিদায় ও বধূবরণ',
-    events: [
-      {
-        id: 'meye-biday',
-        indexLabel: '01',
-        dayId: 'day2',
-        dayGroup: 'morning',
-        title: 'বিদায়',
-        subtitle: 'স্নেহাশীষ ও শুভ বিদায়',
-        date: '26 Feb 2026',
-        time: '9:30 AM',
-        venue: 'Radha-Krishna Bibaho Bhaban, Uttarpara',
-        description:
-          'সকালের মাঙ্গলিক আচার ও পরিবারের ভালোবাসা ও আশীর্বাদ নিয়ে কনের নতুন সংসারে যাত্রা।',
-        attire: 'হালকা সিল্ক বা তাঁতের শাড়ি',
-      },
-      {
-        id: 'bodhu-boron',
-        indexLabel: '02',
-        dayId: 'day2',
-        dayGroup: 'morning',
-        title: 'বধূবরণ',
-        subtitle: 'নববধূকে সাদর বরণ',
-        date: '26 Feb 2026',
-        time: '12:30 PM',
-        venue: 'Ash Family Residence, Uttarpara',
-        description:
-          'আলতা-দুধ, শঙ্খধ্বনি ও বরণডালার সাথে নতুন বাড়িতে নববধূকে সাদর অভ্যর্থনা।',
-        attire: 'ঐতিহ্যবাহী বাঙালি পোশাক',
-      },
-    ],
-  },
-  {
-    id: 'day3',
-    dayNumber: 'Day 3',
-    shortDate: '27 Feb',
-    bengaliDate: '১৪ই ফাল্গুন',
-    fullDateHeading: 'Friday, 27th February 2026',
-    themeTitle: '১৪ই ফাল্গুন, ১৪৩২ · ভাত-কাপড় ও বৌভাত',
-    events: [
-      {
-        id: 'bhat-kapor',
-        indexLabel: '01',
-        dayId: 'day3',
-        dayGroup: 'morning',
-        title: 'ভাত-কাপড়',
-        subtitle: 'চিরন্তন অঙ্গীকার ও মধ্যাহ্নভোজ',
-        date: '27 Feb 2026',
-        time: '12:00 PM',
-        venue: 'Ash Family Residence, Uttarpara',
-        description:
-          'প্রথাগত ভাত-কাপড় অনুষ্ঠানের মধ্য দিয়ে সারাজীবন পাশে থাকার স্নেহময় অঙ্গীকার।',
-        attire: 'ঐতিহ্যবাহী বাঙালি সাজ',
-      },
-      {
-        id: 'reception',
-        indexLabel: '02',
-        dayId: 'day3',
-        dayGroup: 'evening',
-        title: 'Reception / বৌভাত',
-        subtitle: 'সান্ধ্য অভ্যর্থনা ও নৈশভোজ',
-        date: '27 Feb 2026',
-        time: '7:00 PM onwards',
-        venue: 'Radha-Krishna Bibaho Bhaban, Uttarpara',
-        description:
-          'নবদম্পতিকে আশীর্বাদ জানাতে আত্মীয়স্বজন ও বন্ধুদের সাথে আনন্দঘন সান্ধ্য অভ্যর্থনা এবং মহাভোজ।',
-        attire: 'উৎসবের সিল্ক বা জমকালো পোশাক',
       },
     ],
   },
@@ -224,60 +148,57 @@ export const INITIAL_BLESSINGS: BlessingEntry[] = [
   {
     id: 'b-1',
     name: 'অনির্বাণ ও সুদেষ্ণা চট্টোপাধ্যায়',
-    relation: 'পিসেমশাই ও পিসিমা · Kolkata',
+    relation: 'আত্মীয় · Kolkata',
     message:
-      'কুণাল ও তৃষিতার নতুন জীবন ভালোবাসা, শ্রদ্ধা এবং অনাবিল আনন্দে ভরে উঠুক। তোমাদের শুভ পরিণয়ে আমাদের প্রাণভরা আশীর্বাদ রইল।',
-    dateLabel: 'মাঘ, ১৪৩২',
+      'সায়ন ও মধুমিতার নতুন জীবন ভালোবাসা, শ্রদ্ধা এবং অনাবিল আনন্দে ভরে উঠুক। তোমাদের শুভ পরিণয়ে আমাদের প্রাণভরা আশীর্বাদ রইল।',
+    dateLabel: 'মাঘ, ১৪৩৩',
   },
   {
     id: 'b-2',
     name: 'Dr. Subhajit & Rituparna Sen',
-    relation: 'Family Friends · Serampore',
+    relation: 'Family Friends · Kolkata',
     message:
-      'Wishing Kunal and Trishitha a lifetime of laughter, warmth, and cherished memories together. Looking forward to celebrating with both families at Uttarpara.',
-    dateLabel: 'Feb 2026',
+      'Wishing Sayan and Madhumita a lifetime of laughter, warmth, and cherished memories together. Looking forward to celebrating with both families at Kankurgachi.',
+    dateLabel: 'Feb 2027',
   },
   {
     id: 'b-3',
     name: 'মৌসুমী ও প্রদীপ মুখার্জি',
-    relation: 'মামা ও মামীমা · Hooghly',
+    relation: 'শুভানুধ্যায়ী · Kolkata',
     message:
       'দুটি সুন্দর মনের এই পবিত্র মিলন চিরস্থায়ী হোক। সংসারের প্রতিটি দিন যেন আলোকিত ও মঙ্গলময় হয়।',
-    dateLabel: 'মাঘ, ১৪৩২',
+    dateLabel: 'মাঘ, ১৪৩৩',
   },
   {
     id: 'b-4',
     name: 'Ritam & Ankita Banerjee',
-    relation: 'College Friends · Bengaluru',
+    relation: 'Friends · Kolkata',
     message:
       'From endless adda sessions to watching you two tie the knot—couldn’t be happier for you both! Save the extra rosogolla for us.',
-    dateLabel: 'Feb 2026',
+    dateLabel: 'Feb 2027',
   },
 ];
 
 export const WEDDING_COPY = {
-  utility: {
-    saveDate: 'Add to Calendar',
-  },
   hero: {
-    greetingLine1: 'সম্মানিত প্রিয়জন,',
-    greetingLine2: 'আমাদের পরিবার পরিজনসহ আপনাদের সাদর আমন্ত্রণ জানাই আমাদের শুভ পরিণয়ে।',
+    greetingLine1: '।। শ্রীশ্রী প্রজাপতয়ে নমঃ ।।',
+    greetingLine2: 'বসাক ও ঘোষ পরিবারের সাদর আমন্ত্রণ — শুভবিবাহ।',
     title: 'বিয়ের নিমন্ত্রণ',
-    ceremonyBadge: 'শুভ বিবাহ',
-    bengaliDate: '১২ই ফাল্গুন, ১৪৩২',
-    englishDate: '(25th February, 2026)',
-    timeLine1: '7:00 PM',
-    timeLine2: 'onwards',
-    venueLine1: 'Radha-Krishna Bibaho Bhaban',
-    venueLine2: 'Uttarpara, Hooghly',
+    ceremonyBadge: 'শুভবিবাহ',
+    bengaliDate: '২৮শে মাঘ, ১৪৩৩',
+    englishDate: '(11th February, 2027)',
+    timeLine1: 'গোধূলি লগ্ন',
+    timeLine2: 'Thursday Evening',
+    venueLine1: 'Kankurgachi Abhijan Club',
+    venueLine2: 'Phoolbagan, Kankurgachi, Kolkata - 700 054',
     closingBlessing: 'আপনাদের আগমন ও আশীর্বাদ একান্তভাবে কাম্য।',
   },
   saveTheDate: {
-    kicker: 'শুভ দিনক্ষণ · ১২ই ফাল্গুন, ১৪৩২',
-    heading: 'শুভ বিবাহের দিন',
-    lead: 'Wednesday, 25th February 2026 — এই বিশেষ দিনটি আপনাদের ক্যালেন্ডারে চিহ্নিত করে রাখুন।',
-    monthTitle: 'February 2026',
-    bengaliMonth: 'ফাল্গুন, ১৪৩২',
+    kicker: 'শুভ দিনক্ষণ · ২৮শে মাঘ, ১৪৩৩',
+    heading: 'শুভবিবাহের দিন',
+    lead: 'Thursday, 11th February 2027 — একদিনব্যাপী শুভবিবাহ ও প্রীতিসম্মেলন। এই বিশেষ দিনটি ক্যালেন্ডারে চিহ্নিত করে রাখুন।',
+    monthTitle: 'February 2027',
+    bengaliMonth: 'মাঘ, ১৪৩৩',
     weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
     countdownHeadingUpcoming: 'শুভ লগ্নের অপেক্ষা',
     countdownHeadingPast: 'শুভ পরিণয়ের পর থেকে',
@@ -285,65 +206,63 @@ export const WEDDING_COPY = {
     hoursLabel: 'Hours',
     minutesLabel: 'Mins',
     secondsLabel: 'Secs',
-    addToCalendar: 'Add to Calendar',
   },
   gallery: {
-    kicker: 'শুভ স্মৃতির ঝলক · কুণাল ও তৃষিতা',
+    kicker: 'শুভ স্মৃতির ঝলক · সায়ন ও মধুমিতা',
     heading: 'একসাথে পথচলার ঝলক',
     lead: 'ভালোবাসা, ঐতিহ্য এবং দুটি পরিবারের আনন্দের মুহূর্তে সাজানো আমাদের শুভ পরিণয়ের গল্প।',
     slides: [
       {
         id: 'couple-card',
-        title: 'কুণাল ও তৃষিতা',
-        subtitle: '১২ই ফাল্গুন, ১৪৩২ · Uttarpara',
+        title: 'সায়ন ও মধুমিতা',
+        subtitle: '২৮শে মাঘ, ১৪৩৩ · Kankurgachi, Kolkata',
       },
       {
         id: 'gaye-holud',
-        title: 'গায়ে হলুদ ও তত্ত্ব',
-        subtitle: '25 Feb 2026 · 10:30 AM',
+        title: 'শুভবিবাহ ও লগ্ন',
+        subtitle: '11 Feb 2027 · গোধূলি লগ্ন',
       },
       {
         id: 'shubho-drishti',
         title: 'শুভ দৃষ্টি ও মালাবদল',
-        subtitle: '25 Feb 2026 · 7:00 PM',
+        subtitle: '11 Feb 2027 · Thursday Evening',
       },
       {
         id: 'saat-paak',
-        title: 'সাত পাক ও প্রীতিভোজ',
-        subtitle: '25 Feb 2026 · 8:30 PM',
+        title: 'প্রীতিসম্মেলন',
+        subtitle: '11 Feb 2027 · Kankurgachi Abhijan Club',
       },
     ],
   },
   familyMessage: {
-    kicker: 'আন্তরিক আমন্ত্রণ বার্তা',
+    kicker: '।। শ্রীশ্রী প্রজাপতয়ে নমঃ ।।',
     heading: 'পরিবারের সাদর আমন্ত্রণ',
-    lead: 'কুণাল ও তৃষিতার নতুন জীবনের সূচনায় আঁশ ও চৌধুরী পরিবারের পক্ষ থেকে আপনাদের প্রতি রইল আন্তরিক আমন্ত্রণ।',
-    cardKicker: 'আঁশ ও চৌধুরী পরিবারের পক্ষ থেকে',
-    cardTitle: 'সাদর আমন্ত্রণ ও ভালোবাসা',
+    lead: 'Mr. Chandan Basak & Mrs. Ranu Basak cordially invite you to the Wedding & Reception of their son Sayan with Madhumita (D/o. Mr. Nepal Chandra Ghosh & Mrs. Nibedita Ghosh).',
+    cardKicker: 'বিনীত / বিনীতা — বসাক পরিবার',
+    cardTitle: 'সবিনয় নিবেদন',
     quote:
-      '“সম্মানিত প্রিয়জন, আমাদের পরিবার পরিজনসহ আপনাদের সাদর আমন্ত্রণ জানাই আমাদের শুভ পরিণয়ে। এই বিশেষ দিনে আপনাদের সস্নেহ উপস্থিতি ও প্রাণভরা আশীর্বাদ আমাদের আনন্দকে আরও সম্পূর্ণ ও স্মরণীয় করে তুলবে।”',
-    signature: '— আঁশ ও চৌধুরী পরিবার',
-    dressCodeKicker: 'উৎসবের পোশাক',
-    dressCodeHeading: 'বাঙালি ঐতিহ্যবাহী সাজ',
+      '“পরম মঙ্গলময় শ্রী শ্রী প্রজাপতি ঋষির অশেষ কৃপায় মঙ্গল শঙ্খ আর মাঙ্গলিক সানাইয়ের সুরে সুর মিলিয়ে বৈদিক মন্ত্র উচ্চারণের মধ্য দিয়ে আগামী ২৮শে মাঘ, ১৪৩৩ (ইং ১১ই ফেব্রুয়ারি, ২০২৭) বৃহস্পতিবার আমাদের কনিষ্ঠ পুত্র কল্যাণীয় সায়নের সহিত মানিকতলা নিবাসী শ্রীযুক্ত নেপাল চন্দ্র ঘোষ মহাশয় ও শ্রীমতী নিবেদিতা ঘোষ মহাশয়ার দ্বিতীয়া কন্যা কল্যাণীয়া মধুমিতার শুভ পরিণয় সুসম্পন্ন হইবে। এতদুপলক্ষে উক্ত দিবসে সন্ধ্যায় আপনি সবান্ধব উপরি উল্লিখিত প্রাঙ্গণে উপস্থিত থাকিয়া নব দম্পতিকে আশীর্বাদ দানে বাধিত করিবেন।”',
+    signature: '— ঊষারাণী বসাক, চন্দন বসাক ও রানু বসাক',
+    dressCodeKicker: '।। পরিচিতি ও নিবাস ।।',
+    dressCodeHeading: 'বসাক ও ঘোষ পরিবার',
     dressCodeLead:
-      'ঐতিহ্যবাহী বাঙালি পোশাকে—বেনারসি, তসর, সিল্ক শাড়ি অথবা ধুতি-পাঞ্জাবিতে আমাদের শুভ অনুষ্ঠানে যোগ দেওয়ার সাদর আমন্ত্রণ।',
+      'পাত্র: সায়ন বসাক (১০০এ, মাণিকতলা মেন রোড, কলকাতা - ৫৪) · পাত্রী: মধুমিতা ঘোষ (৩এ, কাঁকুড়গাছি সেকেন্ড লেন, কলকাতা - ৫৪)',
   },
   events: {
-    kicker: 'তিন দিনের মাঙ্গলিক অনুষ্ঠানমালা · ১২ই – ১৪ই ফাল্গুন, ১৪৩২',
+    kicker: 'একদিনের মাঙ্গলিক অনুষ্ঠান · ২৮শে মাঘ, ১৪৩৩',
     heading: 'শুভ অনুষ্ঠানসূচি',
-    lead: 'আশীর্বাদ থেকে শুভ বিবাহ ও বৌভাত—প্রতিটি দিনের মাঙ্গলিক অনুষ্ঠানের সময়সূচি দেখে নিন।',
+    lead: 'শুভবিবাহ ও মাঙ্গলিক আচার—Thursday, 11th February 2027-এর সময়সূচি দেখে নিন।',
   },
   venue: {
-    kicker: 'বিবাহ আসরের ঠিকানা · Uttarpara, Hooghly',
+    kicker: 'প্রীতিসম্মেলন · Kankurgachi, Kolkata',
     heading: 'স্থান ও পথনির্দেশ',
-    lead: 'গঙ্গাতীরবর্তী ঐতিহ্যবাহী উত্তরপাড়ায় সহজ যোগাযোগ ব্যবস্থা সহ আমাদের বিবাহ ভবন।',
-    badgeLabel: 'বিবাহ ভবন',
-    hallName: 'Radha-Krishna Bibaho Bhaban',
-    addressFull: 'Uttarpara, Hooghly, West Bengal — 712258',
-    landmarkText: 'Near Uttarpara Railway Station & G.T. Road (5–7 min drive)',
-    timingText: '১২ই ফাল্গুন, ১৪৩২ (25th February 2026) · 7:00 PM onwards',
+    lead: 'কাঁকুড়গাছি গামী যে কোন বাস বা অটোতে কাঁকুড়গাছি পুরনো পোস্ট অফিস অথবা মুকুলবিথি স্কুল।',
+    badgeLabel: 'প্রীতিসম্মেলন',
+    hallName: 'Kankurgachi Abhijan Club',
+    addressFull: '8, Ramkrishna Sarani Road, Scheme VI-M, Phoolbagan, Kankurgachi, Kolkata - 700 054',
+    landmarkText: 'কাঁকুড়গাছি পুরনো পোস্ট অফিস অথবা মুকুলবিথি স্কুল (Bus / Auto)',
+    timingText: '২৮শে মাঘ, ১৪৩৩ (11th February, 2027) · Thursday Evening (গোধূলি লগ্ন)',
     openMaps: 'Open in Google Maps',
-    downloadIcs: 'Add to Calendar',
     copyAddress: 'Copy Address',
     addressCopied: 'Address Copied',
   },
@@ -364,7 +283,7 @@ export const WEDDING_COPY = {
     mealTraditional: 'ঐতিহ্যবাহী বাঙালি (আমিষ ও নিরামিষ)',
     mealVeg: 'সম্পূর্ণ নিরামিষ',
     noteLabel: 'নবদম্পতির জন্য আশীর্বাদ বা বার্তা (ঐচ্ছিক)',
-    notePlaceholder: 'কুণাল ও তৃষিতার জন্য আপনার শুভেচ্ছা লিখুন...',
+    notePlaceholder: 'সায়ন ও মধুমিতার জন্য আপনার শুভেচ্ছা লিখুন...',
     submitBtn: 'Send RSVP & Wishes',
     confirmedTitle: 'আপনার বার্তা সাদরে গৃহীত হয়েছে',
     confirmedSub: 'আমাদের শুভ অনুষ্ঠানে আপনার উপস্থিতি ও ভালোবাসার জন্য অশেষ ধন্যবাদ।',
@@ -381,44 +300,14 @@ export const WEDDING_COPY = {
     justNowLabel: 'এইমাত্র',
   },
   footer: {
-    contactKicker: 'আঁশ ও চৌধুরী পরিবারের পক্ষ থেকে সাদর আমন্ত্রণ',
-    contactOneLabel: '+91 98300 12345 (Ash Family)',
-    contactOneHref: 'tel:+919830012345',
-    contactTwoLabel: '+91 98311 67890 (Chowdhury Family)',
-    contactTwoHref: 'tel:+919831167890',
-    blessing: 'আপনাদের আগমন ও আশীর্বাদ একান্তভাবে কাম্য।',
-    families: 'আঁশ ও চৌধুরী পরিবারের পক্ষ থেকে সাদর আমন্ত্রণ · Uttarpara, Hooghly',
+    contactKicker: 'বসাক ও ঘোষ পরিবারের পক্ষ থেকে সাদর আমন্ত্রণ',
+    contactOneLabel: '+91 XXXXX XXXXX (Basak Family)',
+    contactOneHref: 'tel:+91XXXXXXXXXX',
+    contactTwoLabel: '+91 XXXXX XXXXX (Ghosh Family)',
+    contactTwoHref: 'tel:+91XXXXXXXXXX',
+    blessing: 'পত্র দ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।',
+    families: 'ঊষারাণী বসাক, চন্দন বসাক ও রানু বসাক · Kankurgachi, Kolkata - 700 054',
     backToTop: 'Back to Top',
     studioCredit: 'THE PHOTOGRAPHER HOUSE',
   },
 } as const;
-
-export function downloadWeddingIcs(): void {
-  const icsContent = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Kunal & Trishitha Wedding//Shubho Bibaho//EN',
-    'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH',
-    'BEGIN:VEVENT',
-    'UID:kunal-trishitha-shubho-bibaho-2026@invitation',
-    'DTSTAMP:20260115T120000Z',
-    'DTSTART:20260225T133000Z',
-    'DTEND:20260225T180000Z',
-    'SUMMARY:Shubho Bibaho — Kunal Ash & Trishitha Chowdhury',
-    'DESCRIPTION:Biye Nimontron (12th Falgun 1432 / 25th February 2026, from 7:00 PM). Together with our families, we warmly invite you to join us for our wedding ceremonies and Bengali Priti Bhoj.',
-    'LOCATION:Radha-Krishna Bibaho Bhaban, Uttarpara, Hooghly, West Bengal',
-    'END:VEVENT',
-    'END:VCALENDAR',
-  ].join('\r\n');
-
-  const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'Kunal-Trishitha-Shubho-Bibaho.ics';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  URL.revokeObjectURL(url);
-}

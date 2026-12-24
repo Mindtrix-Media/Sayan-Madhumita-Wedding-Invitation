@@ -149,7 +149,7 @@ export const LeafFlourish: React.FC<{ flip?: boolean; className?: string }> = ({
 );
 
 /**
- * Golden ornamental mandala wreath encircling the '&' between Kunal Ash and Trishitha Chowdhury.
+ * Golden ornamental mandala wreath encircling the '&' between Sayan Basak and Madhumita Ghosh.
  */
 export const GoldenAmpersandWreath: React.FC<{ className?: string }> = ({ className = '' }) => (
   <div className={`relative inline-flex items-center justify-center w-14 h-14 shrink-0 ${className}`}>
@@ -626,7 +626,7 @@ export const CeremonialMotifStrip: React.FC<{ className?: string }> = ({ classNa
 );
 
 /**
- * Artisanal vintage parchment-and-crimson route map illustration for Uttarpara, Hooghly.
+ * Artisanal vintage parchment-and-crimson route map illustration for Kankurgachi, Kolkata.
  */
 export const VenueMapIllustration: React.FC<{ className?: string }> = ({
   className = '',
@@ -636,7 +636,7 @@ export const VenueMapIllustration: React.FC<{ className?: string }> = ({
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     role="img"
-    aria-label="Illustrated route map to Radha-Krishna Bibaho Bhaban in Uttarpara, Hooghly"
+    aria-label="Illustrated route map to Kankurgachi Abhijan Club in Phoolbagan, Kankurgachi, Kolkata"
     className={`w-full h-auto ${className}`}
   >
     {/* Warm parchment map base */}
@@ -690,20 +690,20 @@ export const VenueMapIllustration: React.FC<{ className?: string }> = ({
     <path d="M254 294C314 294 378 286 486 280" stroke="#9B6622" strokeWidth="5" strokeOpacity="0.35" />
     <path d="M254 294C314 294 378 286 486 280" stroke="#8B5A1E" strokeWidth="1.6" />
 
-    {/* Uttarpara Station marker */}
+    {/* Kankurgachi Old Post Office marker */}
     <circle cx="128" cy="162" r="7" fill="#FBF1DF" stroke="#6E4E42" strokeWidth="2.2" />
     <circle cx="128" cy="162" r="2.8" fill="#6E4E42" />
     <text x="42" y="144" fill="#3A1711" fontSize="12" fontWeight="600">
-      Uttarpara Station
+      Kankurgachi PO
     </text>
     <text x="42" y="184" fill="#6C3F32" fontSize="10.5">
-      5–7 min drive
+      Mukulbithi School
     </text>
 
-    {/* Bally Bridge / Dakshineswar approach */}
+    {/* Phoolbagan approach */}
     <rect x="364" y="271" width="128" height="16" rx="3" fill="#FBF1DF" stroke="#8B5A1E" strokeWidth="1" />
     <text x="428" y="283" textAnchor="middle" fill="#3A1711" fontSize="10.5" fontWeight="600">
-      Bally Bridge / Kolkata
+      Phoolbagan / Maniktala
     </text>
 
     {/* River label */}
@@ -715,15 +715,15 @@ export const VenueMapIllustration: React.FC<{ className?: string }> = ({
       fontWeight="600"
       transform="rotate(-82 448 124)"
     >
-      Hooghly River
+      Kolkata - 700 054
     </text>
 
-    {/* G.T. Road label */}
+    {/* Road label */}
     <text x="294" y="64" fill="#8C5911" fontSize="11" fontWeight="600">
-      G.T. Road
+      Ramkrishna Sarani
     </text>
 
-    {/* Highlighted Venue Pin — Radha-Krishna Bibaho Bhaban */}
+    {/* Highlighted Venue Pin — Kankurgachi Abhijan Club */}
     <g transform="translate(284, 154)">
       <circle cx="0" cy="0" r="22" fill="#8B1313" fillOpacity="0.12" />
       <circle cx="0" cy="0" r="13" fill="#8B1313" fillOpacity="0.2" />
@@ -748,10 +748,10 @@ export const VenueMapIllustration: React.FC<{ className?: string }> = ({
       strokeWidth="1.2"
     />
     <text x="285" y="94" textAnchor="middle" fill="#8B1313" fontSize="12.5" fontWeight="700">
-      Radha-Krishna Bibaho Bhaban
+      Kankurgachi Abhijan Club
     </text>
     <text x="285" y="111" textAnchor="middle" fill="#6C3F32" fontSize="10.5">
-      Uttarpara, Hooghly
+      Phoolbagan, Kolkata - 54
     </text>
 
     {/* Compass Rose (bottom left) */}
